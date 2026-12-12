@@ -1,0 +1,74 @@
+
+{% extends "blog/base.html" %}
+{% block title %}
+Mysite - DangKi
+{% endblock %}
+{% block content %}
+    <div class = "container">
+        <div class = "mt-5 row justify-content-center">
+            <div class = "col-6">
+                <div class = "card">
+                    <div class = "card-body">
+                        <h2 class = "text-center">Đăng Ký Tài Khoản</h2>
+                        <div class = "alert d-none" role = "alert" id ="thongbao"></div>
+                    <form action="" id = "Formdangki">
+                    <div class = "mb-3">
+                        <label for=""class = "form-label">Tên đăng ký</label>
+                        <input type="text" id = "username" class = "form-control" placeholder="Nhập tên">
+                        <span id = "usernameError" class = "text-danger"></span>
+                    </div>
+
+                    <div class = "mb-3">
+                        <label for="">Email</label>
+                        <input type="email" id = "email" class = "form-control" placeholder = "abc123@gmail.com">
+                        <span id = "emailError" class = "text-danger"></span>
+                    </div>
+
+                    <div class = "mb-3">
+                        <label for="">Tuổi</label>
+                        <input type="number" id = "age" class = "form-control" placeholder = "Tuổi">
+                        <span id = "ageError" class = "text-danger" ></span>
+                    </div>
+
+                    <div class = "mb-3 form-check">
+                        <label for=""class = "form-label">Giới tính</label>
+                        <div>
+                            <input type="radio" class = "form-check-input" name = "gender" id = "male" value = "Nam">
+                            <label for="male" class = "form-check-label me-4" >Nam</label>
+                        </div>
+                        <div>
+                            <input type="radio" class = "form-check-input" name = "gender" id = "female" value = "Nữ">
+                            <label for="female" class = "form-check-label me-4">Nữ</label>
+                        </div>
+                        <span id = "genderError"class = "text-danger small"></span>
+                    </div>
+
+                    <div class = "mb-3">
+                        <label for=""class = "form-label">Mật khẩu</label>
+                        <input type="password" id ="password" class = "form-control" placeholder="Nhập mật khẩu">
+                        <span id = "passwordError"class = "text-danger"></span>
+                    </div>
+                    
+                    <div class = "mb-3">
+                        <label for=""class = "form-label">Xác nhận mật khẩu</label>
+                        <input type="password" id = "confirm-password" class = "form-control" placeholder="Xác nhận mật khẩu">
+                        <span id = "confirm-passwordError"class = "text-danger"></span>    
+                    </div>
+
+                    <div class = "mb-3 form-check form-switch">
+                        <input type="checkbox"  id = "dark-mode" class = "form-check-input">
+                        <label for="" class = "form-check-label">Dark mode</label>
+                    </div>
+
+                    <button type = "submit" class="btn btn-primary w-100">Đăng Ký</button>
+
+                    </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
+{% endblock %}
